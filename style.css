@@ -185,3 +185,5 @@ footer nav { flex-wrap: wrap; row-gap: 10px; } footer nav a { white-space: nowra
 .price-tiles .save { color: #0F7A4D; }
 @media (max-width: 430px) { .price-tiles { gap: 7px; } .price-tiles li { padding: 12px 3px; } .price-tiles strong { font-size: 20px; } .price-tiles .n { font-size: 12px; } }
 .price-card .price-tiles { padding-left: 0; margin: 10px 0 14px; gap: 10px; }
+
+.lifetime-note { max-width: 65ch; margin-top: 22px; font-size: 16px; line-height: 1.6; }
