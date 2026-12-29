@@ -166,6 +166,7 @@ footer a:hover { color: var(--primary-dark); }
 .price-card .tag { margin: 0 0 10px; }
 .price-card ul { margin: 8px 0 0; padding-left: 18px; color: var(--sub); display: grid; gap: 6px; }
 .fine { color: var(--sub); font-size: 14px; max-width: 75ch; margin-top: 20px; }
+.lifetime-note { background: var(--gold-soft); border-radius: 16px; padding: 14px 18px; max-width: 75ch; margin: 20px 0 0; }
 .made { color: inherit; font-weight: 800; }
 footer nav { flex-wrap: wrap; row-gap: 10px; } footer nav a { white-space: nowrap; }
 
